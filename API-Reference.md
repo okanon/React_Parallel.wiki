@@ -1,14 +1,18 @@
 # Users
 ## Get UserInfo
 Get user information by specifying user ID.
+
 #### Resource URL
 <code>https://api.parallel.com/users/v1/{user_id}</code>
+
 #### Example Request
 <code>GET https://api.parallel.com/users/v1/{user_id}</code>
+
 #### Request Header
 ```
 Authorization: Bearer {Bearer_Token}
 ```
+
 #### Example Response
 ```json
 {
@@ -65,12 +69,15 @@ Display my information.
 
 #### Resource URL
 <code>https://api.parallel.com/users/v1/{user_id}/status</code>
+
 #### Example Request
 <code>GET https://api.parallel.com/users/v1/{user_id}/status</code>
+
 #### Request Header
 ```
 Authorization: Bearer {Bearer_Token}
 ```
+
 #### Example Response
 ```json
 {
@@ -84,5 +91,93 @@ Authorization: Bearer {Bearer_Token}
     "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/80dd592f.jpg",
     "dev" : "normal"
   }
+}
+```
+<br>
+
+## Show Maybe Friends
+Show Twitter friends who are using parallel apps.
+
+#### Resource URL
+<code>https://api.parallelgame.com/v1/users/{user_id}/user_friends/maybe_friends</code>
+
+#### Example Request
+<code>GET https://api.parallelgame.com/v1/users/{user_id}/user_friends/maybe_friends</code>
+
+#### Request Header
+```
+Authorization: Bearer {Bearer_Token}
+```
+
+#### Example Response
+```json
+{
+  "friends" : [
+    {
+      "gender" : "man",
+      "id" : 1111,
+      "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/d0cce413.jpg",
+      "twitter_id" : "TWITTER_ID",
+      "name" : "USER1"
+    }
+  ]
+}
+{
+  "friends" : [
+    {
+      "gender" : "woman",
+      "id" : 2222,
+      "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/d0cce414.jpg",
+      "twitter_id" : "TWITTER_ID",
+      "name" : "USER2"
+    }
+  ]
+}
+```
+<br>
+
+# Search
+## Find Users
+Set keywords and search for users.
+
+#### Resource URL
+<code>https://api.parallelgame.com/v1/users/{id}/user_friends/search</code>
+
+#### Example Request
+<code>GET https://api.parallelgame.com/v1/users/{id}/user_friends/search?query=test</code>
+
+#### Request Header
+```
+Authorization: Bearer {Bearer_Token}
+```
+
+#### Paramaters
+```
+query=test
+```
+
+#### Example Response
+```json
+{
+  "friends" : [
+    {
+      "gender" : "man",
+      "category" : 3,
+      "friend_request_id" : null,
+      "id" : 0000,
+      "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/31a62d1d.jpg",
+      "name" : "USER1",
+      "twitter_id" : "TWITTER_ID"
+    },
+    {
+      "gender" : "woman",
+      "category" : 3,
+      "friend_request_id" : null,
+      "id" : 1111,
+      "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/fde35fc2.png",
+      "name" : "USER2",
+      "twitter_id" : "TWITTER_ID"
+    }
+  ]
 }
 ```
