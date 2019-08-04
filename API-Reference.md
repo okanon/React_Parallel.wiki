@@ -8,7 +8,6 @@ Get user information by specifying user ID.
 #### Request Header
 ```
 Authorization: Bearer {Bearer_Token}
-User-Agent: cocalero-client/2.2.0 (com.reactcorp.cocalero-client; build:2.2.0; iOS 11.3.1) Alamofire/4.8.0
 ```
 #### Example Response
 ```json
