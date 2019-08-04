@@ -3,10 +3,10 @@
 Get user information by specifying user ID.
 
 #### Resource URL
-<code>https://api.parallel.com/users/v1/{user_id}</code>
+<code>https://api.parallel.com/users/v1/{id}</code>
 
 #### Example Request
-<code>GET https://api.parallel.com/users/v1/{user_id}</code>
+<code>GET https://api.parallel.com/users/v1/{id}</code>
 
 #### Request Header
 ```
@@ -68,10 +68,10 @@ Authorization: Bearer {Bearer_Token}
 Display my information.
 
 #### Resource URL
-<code>https://api.parallel.com/users/v1/{user_id}/status</code>
+<code>https://api.parallel.com/users/v1/{id}/status</code>
 
 #### Example Request
-<code>GET https://api.parallel.com/users/v1/{user_id}/status</code>
+<code>GET https://api.parallel.com/users/v1/{id}/status</code>
 
 #### Request Header
 ```
@@ -172,10 +172,10 @@ Authorization: Bearer {Bearer_Token}
 Show Twitter friends who are using parallel apps.
 
 #### Resource URL
-<code>https://api.parallelgame.com/v1/users/{user_id}/user_friends/maybe_friends</code>
+<code>https://api.parallelgame.com/v1/users/{id}/user_friends/maybe_friends</code>
 
 #### Example Request
-<code>GET https://api.parallelgame.com/v1/users/{user_id}/user_friends/maybe_friends</code>
+<code>GET https://api.parallelgame.com/v1/users/{id}/user_friends/maybe_friends</code>
 
 #### Request Header
 ```
