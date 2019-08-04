@@ -119,11 +119,7 @@ Authorization: Bearer {Bearer_Token}
       "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/d0cce413.jpg",
       "twitter_id" : "TWITTER_ID",
       "name" : "USER1"
-    }
-  ]
-}
-{
-  "friends" : [
+    },
     {
       "gender" : "woman",
       "id" : 2222,
