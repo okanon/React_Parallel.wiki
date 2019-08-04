@@ -96,7 +96,7 @@ Authorization: Bearer {Bearer_Token}
 <br>
 
 ## Request Friend
-
+Make a friend request to the user by specifying the `user_id`.
 #### Resource URL
 <code>https://api.parallelgame.com/v1/users/{id}/friend_requests</code>
 
