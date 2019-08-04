@@ -13,12 +13,12 @@ Authorization: Bearer {Bearer_Token}
 ```json
 {
   "user" : {
-    "id" : 3095,
+    "id" : 0000,
     "description" : "",
     "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/80dd592f.jpg",
     "user_images" : [
       {
-        "id" : 5172,
+        "id" : 4444,
         "url" : "https://storage.googleapis.com/cocalero-pro/user_image/80dd592f.jpg",
         "order" : 1
       }
@@ -27,7 +27,7 @@ Authorization: Bearer {Bearer_Token}
     "is_twitter" : true,
     "category" : 3,
     "friend_request_id" : null,
-    "chat_group_id" : 1039,
+    "chat_group_id" : 1111,
     "user_tags" : [
       {
         "deleted_at" : null,
@@ -41,11 +41,11 @@ Authorization: Bearer {Bearer_Token}
     "user_games" : [
       {
         "uid" : "",
-        "id" : 1332,
+        "id" : 2222,
         "deleted_at" : null,
         "game_id" : 1,
         "created_at" : "2019-08-04T16:30:27.000+09:00",
-        "user_id" : 3095,
+        "user_id" : 0000,
         "uname" : null,
         "updated_at" : "2019-08-04T16:30:27.000+09:00"
       }
@@ -61,3 +61,28 @@ Authorization: Bearer {Bearer_Token}
 <br>
 
 ## Get Profile
+Display my information.
+
+#### Resource URL
+<code>https://api.parallel.com/users/v1/{user_id}/status</code>
+#### Example Request
+<code>GET https://api.parallel.com/users/v1/{user_id}/status</code>
+#### Request Header
+```
+Authorization: Bearer {Bearer_Token}
+```
+#### Example Response
+```json
+{
+  "user" : {
+    "activation" : false,
+    "name" : "USER_NAME",
+    "friend_request_count" : 0,
+    "id" : 0000,
+    "token" : "BEARER_TOKEN",
+    "twitter_id" : "TWITTER_ID",
+    "user_image" : "https://storage.googleapis.com/cocalero-pro/user_image/80dd592f.jpg",
+    "dev" : "normal"
+  }
+}
+```
