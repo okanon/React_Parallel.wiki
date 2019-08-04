@@ -1,8 +1,15 @@
-## Users
+# Users
+## Get UserInfo
+Get user information by specifying user ID.
 #### Resource URL
 <code>https://api.parallel.com/users/v1/{user_id}</code>
 #### Example Request
 <code>GET https://api.parallel.com/users/v1/{user_id}</code>
+#### Request Header
+```
+Authorization: Bearer {Bearer_Token}
+User-Agent: cocalero-client/2.2.0 (com.reactcorp.cocalero-client; build:2.2.0; iOS 11.3.1) Alamofire/4.8.0
+```
 #### Example Response
 ```json
 {
@@ -52,3 +59,6 @@
   }
 }
 ```
+<br>
+
+## Get Profile
